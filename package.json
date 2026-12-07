@@ -60,10 +60,10 @@
   },
   "homepage": "https://github.com/luoxiangfan/vue-use-clipboard#readme",
   "devDependencies": {
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "typescript": "^7.0.2",
     "unbuild": "^3.6.1",
-    "vue": "^3.5.46"
+    "vue": "^3.5.47"
   },
   "peerDependencies": {
     "vue": ">3.0.0"
