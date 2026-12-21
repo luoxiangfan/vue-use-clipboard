@@ -61,7 +61,7 @@
   "homepage": "https://github.com/luoxiangfan/vue-use-clipboard#readme",
   "devDependencies": {
     "prettier": "^3.10.3",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "unbuild": "^3.6.1",
     "vue": "^3.5.47"
   },
